@@ -1,0 +1,6 @@
+clients/**/*.jpg
+clients/**/*.jpeg
+clients/**/*.png
+clients/**/*.webp
+!clients/example-client/
+__pycache__/
