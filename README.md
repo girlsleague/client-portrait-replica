@@ -9,7 +9,7 @@
 把本仓库克隆到你的 Agent 技能目录（支持 SKILL.md 的 harness 均可，如 DeepSeek harness、Muse、Codex 等）：
 
 ```bash
-git clone https://github.com/girlsleague/-client-portrait-replica.git
+git clone https://github.com/girlsleague/client-portrait-replica.git
 ```
 
 然后在对话里丢一张喜欢的图、说用哪位客户即可。客户照片放 `clients/<客户名>/`（模板见 `clients/example-client/`），已被 .gitignore 忽略，不会误传。
